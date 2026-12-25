@@ -384,6 +384,71 @@ Cauã Reymond;N,D,Drama;Foi modelo|Surfa e luta|Malhação|Dois Irmãos|Jorginho
 RAW['Ator ou atriz']+=more4();
 function more4(){return MAIS4.filter(l=>!tem4(l)).map(l=>'\n'+l).join('')}
 function tem4(l){return RAW['Ator ou atriz'].includes('\n'+l.split(';')[0]+';')}
+{const t=new Set(RAW['Bíblia'].split('\n').map(l=>l.split(';')[0].split('/')[0]));RAW['Bíblia']+=`Melquisedeque;Antigo Testamento,Personagens;Trouxe pão e vinho|Recebeu dízimos|Rei de Salém
+Labão;Antigo Testamento,Personagens;Fez uma grande troca de noivas|Perdeu seus ídolos|Sogro de Jacó
+Potifar;Antigo Testamento,Personagens;Oficial egípcio|Acreditou numa acusação falsa|Primeiro senhor de José no Egito
+Jetro;Antigo Testamento,Personagens;Deu conselho sobre delegar|Sacerdote de Midiã|Sogro de Moisés
+Corá;Antigo Testamento,Personagens;Liderou uma revolta|Desafiou Arão|A terra o engoliu
+Acã;Antigo Testamento,Personagens;Escondeu uma capa|Causou uma derrota em Ai|Tomou o que era proibido
+Gideão;Antigo Testamento,Personagens;Um teste com lã|Trezentos homens|Atacou os midianitas com tochas
+Jefté;Antigo Testamento,Personagens;Fez um voto precipitado|Era de Gileade|Juiz que venceu os amonitas
+Eúde;Antigo Testamento,Personagens;Era canhoto|Escondeu um punhal|Matou o rei Eglom
+Boaz;Antigo Testamento,Personagens;Dono de campos|Resgatador de família|Marido de Rute
+Abner;Antigo Testamento,Personagens;Comandava um exército|Primo de Saul|Morto por Joabe
+Joabe;Antigo Testamento,Personagens;Sobrinho de um rei|Feriu Absalão|General de Davi
+Mefibosete;Antigo Testamento,Personagens;Aleijado dos pés|Comia à mesa do rei|Filho de Jônatas
+Urias;Antigo Testamento,Personagens;Recusou ir para casa|Levou a própria sentença numa carta|Marido de Bate-Seba
+Jeroboão;Antigo Testamento,Personagens;Recebeu dez pedaços de um manto|Fez bezerros de ouro|Primeiro rei do reino do norte
+Jeú;Antigo Testamento,Personagens;Guiava furiosamente|Ungido por um enviado de Eliseu|Derrubou a casa de Acabe
+Manassés, rei de Judá/Manassés;Antigo Testamento,Personagens;Começou a reinar aos doze anos|Reinou cinquenta e cinco anos|Filho de Ezequias
+Zorobabel;Antigo Testamento,Personagens;Liderou um retorno|Lançou alicerces|Governador na reconstrução do templo
+Baruque;Antigo Testamento,Personagens;Escreveu o que ouvia|Leu um rolo no templo|Secretário de Jeremias
+Ciro;Antigo Testamento,Personagens;Um decreto libertador|Rei da Pérsia|Permitiu a volta dos judeus
+Noemi;Antigo Testamento,Mulheres;Pediu para ser chamada Mara|Voltou de Moabe|Sogra de Rute
+Orfa;Antigo Testamento,Mulheres;Chorou numa despedida|Voltou ao seu povo|Cunhada de Rute
+Penina;Antigo Testamento,Mulheres;Provocava uma rival|Tinha filhos|Outra esposa de Elcana
+Mical;Antigo Testamento,Mulheres;Ajudou o marido a fugir pela janela|Desprezou uma dança|Filha de Saul
+Vasti;Antigo Testamento,Mulheres;Recusou comparecer|Perdeu a coroa|Rainha antes de Ester
+Ester;Antigo Testamento,Mulheres;Jejuou três dias|Arriscou-se diante do rei|Também chamada Hadassa
+A viúva de Sarepta/Viúva de Sarepta;Antigo Testamento,Mulheres;Um punhado de farinha|O azeite não acabou|Hospedou Elias
+A rainha de Sabá/Rainha de Sabá;Antigo Testamento,Mulheres;Trouxe especiarias|Fez perguntas difíceis|Visitou Salomão
+Matias;Novo Testamento,Personagens;Escolhido por sorte|Completou o grupo|Substituiu Judas
+Ananias de Damasco;Novo Testamento,Personagens;Ouviu um chamado em visão|Foi à rua Direita|Impôs as mãos em Saulo
+Gamaliel;Novo Testamento,Personagens;Aconselhou cautela|Mestre respeitado da Lei|Professor de Paulo
+Apolo;Novo Testamento,Personagens;Eloquente nas Escrituras|Natural de Alexandria|Instruído por Priscila e Áquila
+Onésimo;Novo Testamento,Personagens;Fugiu de casa alheia|Voltou com uma carta|Servo de Filemom
+Êutico;Novo Testamento,Personagens;Sentado numa janela|Dormiu num sermão longo|Caiu do terceiro andar
+Jairo;Novo Testamento,Personagens;Chefe de sinagoga|Ajoelhou-se pela filha|Sua menina se levantou
+Malco;Novo Testamento,Personagens;Estava numa prisão noturna|Perdeu uma orelha|Servo do sumo sacerdote
+Simão de Cirene;Novo Testamento,Personagens;Vinha do campo|Pai de Alexandre e Rufo|Carregou a cruz
+José de Arimateia;Novo Testamento,Personagens;Membro do conselho|Pediu um corpo|Cedeu o sepulcro
+Caifás;Novo Testamento,Personagens;Rasgou as vestes|Genro de Anás|Sumo sacerdote no julgamento
+A escada de Jacó/Escada de Jacó;Antigo Testamento,Objetos;Uma pedra como travesseiro|Anjos subiam e desciam|Sonho em Betel
+A serpente de bronze/Serpente de bronze;Antigo Testamento,Objetos;Feita no deserto|Erguida numa haste|Quem olhava vivia
+As trombetas de Jericó/Trombetas;Antigo Testamento,Objetos;Chifres de carneiro|Tocadas por sacerdotes|Soaram antes da queda
+A harpa de Davi/Harpa;Antigo Testamento,Objetos;Tocada diante de um rei|Acalmava um espírito|Instrumento do jovem pastor
+A capa de Elias/Capa de Elias;Antigo Testamento,Objetos;Feriu as águas|Caiu do alto|Herdada por Eliseu
+Betel;Antigo Testamento,Lugares;Uma pedra ungida|Significa casa de Deus|Onde Jacó sonhou
+Hebrom;Antigo Testamento,Lugares;Sepulcro de família por perto|Davi reinou ali sete anos|Cidade ligada à caverna de Macpela
+Gósen;Antigo Testamento,Lugares;Boa para rebanhos|Poupada de pragas|Região dos israelitas no Egito
+Monte Nebo;Antigo Testamento,Lugares;Uma vista panorâmica|Em Moabe|Onde Moisés viu a terra e morreu
+Siló;Antigo Testamento,Lugares;Festa anual|Ana orou ali|Onde ficava o tabernáculo no tempo de Eli
+Betânia;Novo Testamento,Lugares;Perto de Jerusalém|Um perfume derramado|Cidade de Marta e Lázaro
+Cafarnaum;Novo Testamento,Lugares;À beira do mar|Uma coletoria|Base do ministério na Galileia
+Emaús;Novo Testamento,Lugares;Uma caminhada à tarde|Corações ardendo|Reconhecido ao partir o pão
+Antioquia;Novo Testamento,Lugares;Igreja missionária|Na Síria|Onde surgiu o nome cristãos
+Malta;Novo Testamento,Lugares;Fogueira e uma víbora|Ilha do naufrágio|Paulo ficou três meses
+O Credor Incompassivo/Servo Impiedoso;Novo Testamento,Parábolas;Dez mil talentos|Cem denários|Perdoado que não perdoou
+Os Trabalhadores da Vinha;Novo Testamento,Parábolas;Várias horas de contratação|Um denário para cada|Os últimos serão primeiros
+O Rico Insensato;Novo Testamento,Parábolas;Celeiros pequenos demais|Alma, descansa|Morreria naquela noite
+A Pérola de Grande Valor;Novo Testamento,Parábolas;Um negociante|Vendeu tudo|Uma joia sem igual
+O Tesouro Escondido;Novo Testamento,Parábolas;Achado num campo|Alegria|Comprou o terreno inteiro
+Cura da sogra de Pedro;Novo Testamento,Milagres;Febre alta|Numa casa em Cafarnaum|Levantou-se e serviu
+A tempestade acalmada;Novo Testamento,Milagres;Alguém dormia na popa|Ondas no barco|O vento obedeceu
+Cura da mão ressequida;Novo Testamento,Milagres;Num sábado|Na sinagoga|Estende a tua mão
+A moeda na boca do peixe;Novo Testamento,Milagres;Uma cobrança de imposto|Pedro lançou o anzol|Um estáter
+Cura do servo do centurião;Novo Testamento,Milagres;À distância|Fé admirável|Pedido de um oficial romano
+A figueira que secou;Novo Testamento,Milagres;Só folhas|Perto de Betânia|Não deu fruto nunca mais`.split('\n').filter(l=>!t.has(l.split(';')[0].split('/')[0])).map(l=>'\n'+l).join('')}
 const NOMES={N:'Nacional',I:'Internacional',V:'Até 1999',D:'De 2000 em diante'};
 const B={};for(const k in RAW)B[k]=RAW[k].split('\n').map(l=>{const [nm,tg,d]=l.split(';');return{nm:nm.split('/'),tags:tg.split(',').map(t=>NOMES[t]||t),dicas:d.split('|')}});
 let sub='Todos',modo='Normal';
@@ -402,7 +467,17 @@ function inicio(){
   const cs=$('cats').querySelectorAll('button');cs.forEach(c=>c.onclick=()=>{cat=c.dataset.k;sub='Todos';cs.forEach(x=>x.setAttribute('aria-pressed',x===c));subs()});subs();
 }
 function solo(){inicio()}
-function gerar(){const x=tirar(cat+sub,B[cat].filter(x=>sub==='Todos'||x.tags.includes(sub)));rodada({resposta:x.nm[0],aceitas:x.nm,dicas:x.dicas,tags:x.tags},1,'')}
+const vistas={};let ultima;
+function gerar(){
+  let v={};try{v=JSON.parse(localStorage.getItem('vistas'))||{}}catch(e){}
+  Object.assign(vistas,v);
+  const l=B[cat].filter(x=>sub==='Todos'||x.tags.includes(sub)),k=x=>cat+':'+x.nm[0];
+  let novas=l.filter(x=>(vistas[k(x)]||0)===Math.min(...l.map(y=>vistas[k(y)]||0)));
+  if(novas.length>1)novas=novas.filter(x=>k(x)!==ultima);
+  const e=embaralha(novas)[0],n=vistas[k(e)]||0;vistas[k(e)]=n+1;ultima=k(e);
+  try{localStorage.setItem('vistas',JSON.stringify(vistas))}catch(x){}
+  const x={...e,dicas:n?[...embaralha(e.dicas.slice(0,-1)),e.dicas.at(-1)]:e.dicas};
+  rodada({resposta:x.nm[0],aceitas:x.nm,dicas:x.dicas,tags:x.tags},1,'')}
 let pontosDica=1,serie=0,total=0;
 function rodada(r,n,aviso){
   tela(0,`<h1>Quem ou o que é?</h1><p>${cat}, ${sub}. Dica ${n} de ${r.dicas.length}.</p><h1 id="t" aria-live="off">${modo==='Fácil'?7:15} s</h1><div class="dots">${r.dicas.map((_,i)=>`<i class="${i<n?'f':''}"></i>`).join('')}</div><p>Vale ${(r.dicas.length+1-n)*10} pontos.</p>${quadro()}<p id="err" role="alert">${aviso}</p><div class="clue new">${r.dicas[n-1]}</div>${r.dicas.slice(0,n-1).reverse().map(x=>`<div class="clue">${x}</div>`).join('')}<label>Seu palpite<input id="g" autocomplete="off" enterkeyhint="send"></label>`,
@@ -423,7 +498,7 @@ function rodada(r,n,aviso){
 function fim(r,ok){
   abortar();
   const n=ok?pontosDica:r.dicas.length+1;const d=dados();d.pts+=(r.dicas.length+1-n)*10;if(ok){d.ac++;d.seq++;d.rec=Math.max(d.rec,d.seq)}else{d.er++;d.seq=0}salvaSolo();
-  tela(0,`<div class="center"><div class="seal">${ok?'★':'✕'}</div><h1>${ok?'Você acertou!':'Não foi dessa vez'}</h1><p>Era <b>${r.resposta}</b>.</p><p>${ok?'+'+(r.dicas.length+1-n)*10+' pontos':'Sem pontos nesta rodada'} no modo ${modo||'Normal'}.</p></div>${quadro()}`,[['Repetir este tema',gerar],['Menu principal',inicio,1]]);
+  tela(0,`<div class="center"><div class="seal">${ok?'★':'✕'}</div><h1>${ok?'Você acertou!':'Não foi dessa vez'}</h1><p>Era <b>${r.resposta}</b>.</p><p>${ok?'+'+(r.dicas.length+1-n)*10+' pontos':'Sem pontos nesta rodada'} no modo ${modo||'Normal'}.</p></div>${quadro()}`,[['Próxima pergunta',gerar],['Menu principal',inicio,1]]);
   jingle(ok);if(ok)confete();
 }
 
